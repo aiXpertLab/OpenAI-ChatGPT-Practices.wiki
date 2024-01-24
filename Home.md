@@ -1,10 +1,13 @@
 ![Alt text](./images/openai.png)
 > Our goal is to make above all working as claimed. 
 
-## Roadmap
+### 0. Prerequisite
 
 * [Getting Started with OpenAI](https://platform.openai.com/docs/quickstart?context=python)
-* [CAPABILITES - Text Generation](./TextGeneration)
+
+### 1. Capabilities
+
+[1.1 Text Generation](./TextGeneration)
 * [Cheat Sheet](./Cheat-Sheet)
     * [Most common tasks](./Cheat-Sheet#most-common-tasks)
     * [Cache](./Cheat-Sheet#cache)
