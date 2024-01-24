@@ -1,4 +1,4 @@
-> #### Everything has a beginning. For using a framework, it's installation.
+> #### Everything has a beginning. For learning ChatGPT, it's Text Generation.
 
 ## Installation
 
