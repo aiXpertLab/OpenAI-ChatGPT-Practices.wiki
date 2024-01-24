@@ -1,5 +1,7 @@
 > #### Everything has a beginning. For learning ChatGPT, it's Text Generation.
 
+![Alt text](./images/textgeneration.png)
+
 ## Installation
 
 ### Swift Package Manager

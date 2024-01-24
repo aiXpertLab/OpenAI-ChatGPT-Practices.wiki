@@ -1,4 +1,4 @@
-![Alt text](./images/image.png)
+![Alt text](./images/openai.png)
 > Our goal is to make above all working as claimed. 
 
 ## Roadmap
