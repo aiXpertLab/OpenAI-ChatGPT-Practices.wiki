@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/onevcat/Kingfisher/master/images/logo.png)
+
 
 Kingfisher is a powerful, pure-Swift library for downloading and caching images from the web. It provides you a chance to use a pure-Swift way to work with remote images in your next app.
 
