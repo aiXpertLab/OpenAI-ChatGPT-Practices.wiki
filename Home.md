@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/onevcat/Kingfisher/master/images/logo.png)
+![key_features_of_openai_chatgpt_software_ai_chatbot_for_different_industries_ai_ss_slide01](https://github.com/aiXpertLab/OpenAI-ChatGPT-Practices/assets/45121432/990f5755-2202-40c6-a843-9a70442adf35)
 
 > #### A powerful and pure Swift library for downloading and caching image from the web.
 
