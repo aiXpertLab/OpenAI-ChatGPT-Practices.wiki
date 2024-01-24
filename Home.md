@@ -4,7 +4,7 @@
 
 ## Getting Started
 
-* [Getting Started with OpenAI ChatGPT](./Getting-Started-with-OpenAI)
+* [Getting Started with OpenAI](./Getting-Started-with-OpenAI)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [Most common tasks](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet#most-common-tasks)
